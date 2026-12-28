@@ -11,3 +11,5 @@ h2 { font-size: 1.15em; margin-top: 2em; }
 ul { padding-left: 1.3em; }
 li { margin: 0.35em 0; }
 a { color: var(--accent); }
+.key { background: #eef6f3; border-radius: 12px; padding: 14px 18px; }
+@media (prefers-color-scheme: dark) { .key { background: #10231d; } }
